@@ -1,0 +1,23 @@
+digraph Lupa {
+  graph [rankdir=TB, bgcolor="#ffffff", pad="0.2", nodesep="0.45", ranksep="0.42", fontname="DejaVu Sans"];
+  node  [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=12, color="#d7dbe0", fillcolor="#f7f8fa", penwidth=1.2, margin="0.22,0.12"];
+  edge  [color="#9aa3ad", penwidth=1.3, arrowsize=0.75];
+
+  entrada [label=<<b>Entrada</b><br/><font point-size="11">PDF ou DOCX · até 50 MB</font>>, fillcolor="#eef2f7"];
+
+  leitura [label=<<b>Leitura</b><br/><font point-size="11">PyMuPDF <i>get_texttrace</i> — rastros, cor, opacidade, fonte, caixa<br/>OOXML — <i>vanish</i>, estilos herdados, revisões, campos, partes</font>>];
+
+  regras [label=<<b>Motor de regras · analyzer.py</b><br/><font point-size="11">texto invisível · cor branca · fonte &lt; 2 pt · texto fora da página<br/>texto extraído sem pintura · possível instrução · metadados · referência a IA</font>>, fillcolor="#fdfaf4", color="#e2d3b8"];
+
+  achado [label=<<b>Evidência para revisão</b><br/><font point-size="11">Finding(tipo, localização, trecho, motivo) · SHA-256 do original · limites declarados</font>>];
+
+  tela [label=<<b>Tabela e detalhe</b><br/><font point-size="10">trilha por página e área</font>>];
+  previa [label=<<b>Prévia marcada</b><br/><font point-size="10">destaque no PDF · PNG</font>>];
+  rel [label=<<b>Relatório .txt</b><br/><font point-size="10">achados · metadados · limites</font>>];
+
+  entrada -> leitura -> regras -> achado;
+  achado -> tela;
+  achado -> previa;
+  achado -> rel;
+  {rank=same; tela; previa; rel;}
+}

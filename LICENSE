@@ -1,0 +1,14 @@
+Copyright (c) 2026 Igor Costa Tude de Cerqueira. Todos os direitos reservados.
+
+Este repositório tem finalidade de apresentação técnica. Nenhuma parte do
+conteúdo aqui publicado — textos, imagens, diagramas, vídeo ou qualquer
+material derivado — pode ser reproduzida, distribuída, modificada ou usada
+para treinar modelos sem autorização prévia e por escrito do titular.
+
+O código-fonte do aplicativo Lupa Forense não é distribuído por este
+repositório e permanece proprietário. Acesso ao código pode ser concedido,
+caso a caso, para avaliação em processo seletivo, auditoria técnica ou
+parceria, mediante solicitação por escrito.
+
+O aplicativo depende de bibliotecas de terceiros com licenças próprias,
+incluindo o PyMuPDF (AGPL-3.0), cujos termos se aplicam ao uso da biblioteca.
